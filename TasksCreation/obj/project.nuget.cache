@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "+EFk6x93Vy4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Guilherme.Goncalves\\source\\repos\\TasksCreation\\TasksCreation\\TasksCreation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Guilherme.Goncalves\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\Guilherme.Goncalves\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
+    "C:\\Users\\Guilherme.Goncalves\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\Guilherme.Goncalves\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Guilherme.Goncalves\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.2.3\\swashbuckle.aspnetcore.swaggerui.10.2.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "O pacote 'Microsoft.OpenApi' 2.0.0 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "C:\\Users\\Guilherme.Goncalves\\source\\repos\\TasksCreation\\TasksCreation\\TasksCreation.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Guilherme.Goncalves\\source\\repos\\TasksCreation\\TasksCreation\\TasksCreation.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
